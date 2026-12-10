@@ -105,11 +105,17 @@ the Theme but are there for your buttons and HUD (see the demo scene).
 
 ## Full pack
 
-**[Crisp Quest on itch.io](https://anipixels.itch.io/crisp-quest)** has **135 pieces in each of 6 material themes** (Carved Wood, Parchment & Ink,
-Stone & Iron, Royal Gold, Elven Silver, Arcane - different drawings, not recolours), **147 fantasy icons** in white and dark and
-**37 colour icons** - 1141 images (3423 files as PNG 1x, PNG 2x and SVG). Its Godot themes cover what this one cannot: every
-button size with all four states, switch and radio art, tabs, scroll bar, dropdown list, all five rarity borders, equipment
-slots, cooldown overlays, orbs, stamina and experience bars, focus and disabled art, and a theme per material.
+**[Crisp Quest on itch.io](https://anipixels.itch.io/crisp-quest)** ($6.99) has **135 pieces in each of 6 material themes** (Carved Wood, Parchment & Ink, Stone & Iron, Royal Gold, Elven Silver, Arcane), **147 fantasy icons** in white and dark plus **37 colour icons** (**184 icons total** — 1,141 images / 3,423 files as PNG 1x, PNG 2x and SVG), plus **16 matched RPG UI SFX** (`OGG + WAV`), Godot 4 themes + `ui_audio.gd` script, an offline `CATALOG.html` browser, and starter `Unity/CrispUiAudio.cs`.
+
+Or save with bundles: get 8 UI, icon and font packs in the [Crisp Complete UI & Icons Bundle](https://itch.io/s/229393/crisp-complete-ui-icons-bundle) ($11.99, normally $49.92) or all 24 Crisp packs in the [Crisp Everything Bundle](https://itch.io/s/203391/crisp-everything-bundle) ($17.99, normally $145.76).
+
+## Free browser tools & Godot 4 guides
+
+- [UI sound board](https://anipixels.github.io/tools/ui-sound-board/) — search and play 206 free SFX samplers in browser
+- [SFX pitch & variation studio](https://anipixels.github.io/tools/sfx-pitch-studio/) — test semitone shifts, random pitch jitter and copy Godot 4 / Unity code
+- [Sprite sheet grid & FPS inspector](https://anipixels.github.io/tools/sprite-sheet-inspector/) — slice grids, inspect origin crosshairs and preview animation speed
+- [Audio loudness & loop-seam checker](https://anipixels.github.io/tools/audio-loop-checker/) — measure peak dBFS, RMS, dead air and loop-seam joins locally
+- [How-to guides](https://anipixels.github.io/guides/) — 19 tested step-by-step tutorials for Godot 4, Unity (C#) and Ren'Py 8
 
 ## Godot version
 
